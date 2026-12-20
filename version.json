@@ -1,1 +1,18 @@
-{"alpha": "0.5", "versao": "0.5.0", "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/CANTO_Alpha_0.5_instalador.zxp", "variantes": {"oficial": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/CANTO_Alpha_0.5_instalador.zxp", "teste": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/CANTO_TESTE_Alpha_0.5_instalador.zxp", "betatester": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/CANTO_BETATESTER_Alpha_0.5_instalador.zxp"}, "sha256": {"oficial": "02bd6cadf85bb411c5f2102ced08ceedf886ca00433460fb2a4e6f94901c5ff1", "teste": "f49636d69737c4219f0cd597f45bebd3d611d9c7c56b5e3f580c0b7d71e74221", "betatester": "f9081b92bd6d5beb00290e4a26804c0748555a67dd26424beac157de95fcc114"}, "notas": "CANTO Alpha 0.5 - redesign completo do painel (so visual): previa heroi com guia de margem ao vivo, miniatura do canto em cada jeito, poucos blocos por tela, sliders legiveis, Aplicar sempre visivel, contraste AA. PiP aplicado igual ao da 0.4. .zxp e o caminho principal de instalacao.", "canal": "stable", "beta": null}
+{
+  "alpha": "0.6",
+  "versao": "0.6.0",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/CANTO_Alpha_0.6_instalador.zxp",
+  "variantes": {
+    "oficial": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/CANTO_Alpha_0.6_instalador.zxp",
+    "teste": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/CANTO_TESTE_Alpha_0.6_instalador.zxp",
+    "betatester": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/CANTO_BETATESTER_Alpha_0.6_instalador.zxp"
+  },
+  "sha256": {
+    "oficial": "c583bf088c681fda144ca2be47d22b81ddee20577848510e53527b61aa3248ee",
+    "teste": "3a4ee32c8eeb5aea0ed642e8aff49f78d06be1db00b484666223124d6956bfc6",
+    "betatester": "77807360cebc5ae9596285c3ff35e4f60887cc6cf413545ea4f34f106bd2b222"
+  },
+  "notas": "CANTO Alpha 0.6 - varredura completa: contrato painel-host no After corrigido, previa espelha cantos/circulo, Rounded Crop por matchName PT/EN, parcial honesto, atualizador com variante conferida. Visual aprovado intacto. .zxp e o caminho principal de instalacao.",
+  "canal": "stable",
+  "beta": null
+}
