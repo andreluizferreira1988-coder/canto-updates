@@ -1,18 +1,18 @@
 {
-  "alpha": "0.6",
-  "versao": "0.6.0",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/CANTO_Alpha_0.6_instalador.zxp",
+  "alpha": "0.7",
+  "versao": "0.7.0",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/CANTO_Alpha_0.7_instalador.zxp",
   "variantes": {
-    "oficial": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/CANTO_Alpha_0.6_instalador.zxp",
-    "teste": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/CANTO_TESTE_Alpha_0.6_instalador.zxp",
-    "betatester": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/CANTO_BETATESTER_Alpha_0.6_instalador.zxp"
+    "oficial": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/CANTO_Alpha_0.7_instalador.zxp",
+    "teste": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/CANTO_TESTE_Alpha_0.7_instalador.zxp",
+    "betatester": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/CANTO_BETATESTER_Alpha_0.7_instalador.zxp"
   },
   "sha256": {
-    "oficial": "c583bf088c681fda144ca2be47d22b81ddee20577848510e53527b61aa3248ee",
-    "teste": "3a4ee32c8eeb5aea0ed642e8aff49f78d06be1db00b484666223124d6956bfc6",
-    "betatester": "77807360cebc5ae9596285c3ff35e4f60887cc6cf413545ea4f34f106bd2b222"
+    "oficial": "ad3c0ab91d58b0c51579bab153a0cf05a28a5d219987d18d32337d38497427c5",
+    "teste": "647ae5b34abf91787311ee9218c8d5e8c54ba8794762c289dad76717c397942b",
+    "betatester": "bdfed18663accec149dea1dfc61965f5077f22995adfd8a79d532b76dc25b2d1"
   },
-  "notas": "CANTO Alpha 0.6 - varredura completa: contrato painel-host no After corrigido, previa espelha cantos/circulo, Rounded Crop por matchName PT/EN, parcial honesto, atualizador com variante conferida. Visual aprovado intacto. .zxp e o caminho principal de instalacao.",
+  "notas": "CANTO Alpha 0.7 - onboarding completo na primeira execucao: tour guiado com exemplo na previa, aplicar durante o tour, pulavel, nao repete. Visual aprovado intacto. .zxp e o caminho principal de instalacao.",
   "canal": "stable",
   "beta": null
 }
