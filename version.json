@@ -1,18 +1,1 @@
-{
-  "alpha": "0.7",
-  "versao": "0.7.0",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/CANTO_Alpha_0.7_instalador.zxp",
-  "variantes": {
-    "oficial": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/CANTO_Alpha_0.7_instalador.zxp",
-    "teste": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/CANTO_TESTE_Alpha_0.7_instalador.zxp",
-    "betatester": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/CANTO_BETATESTER_Alpha_0.7_instalador.zxp"
-  },
-  "sha256": {
-    "oficial": "ad3c0ab91d58b0c51579bab153a0cf05a28a5d219987d18d32337d38497427c5",
-    "teste": "647ae5b34abf91787311ee9218c8d5e8c54ba8794762c289dad76717c397942b",
-    "betatester": "bdfed18663accec149dea1dfc61965f5077f22995adfd8a79d532b76dc25b2d1"
-  },
-  "notas": "CANTO Alpha 0.7 - onboarding completo na primeira execucao: tour guiado com exemplo na previa, aplicar durante o tour, pulavel, nao repete. Visual aprovado intacto. .zxp e o caminho principal de instalacao.",
-  "canal": "stable",
-  "beta": null
-}
+{"alpha": "0.9", "versao": "0.9.0", "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_Alpha_0.9_instalador.zxp", "variantes": {"oficial": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_Alpha_0.9_instalador.zxp", "teste": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_TESTE_Alpha_0.9_instalador.zxp", "betatester": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_BETATESTER_Alpha_0.9_instalador.zxp"}, "sha256": {"oficial": "1173cd66af7c21a7ee80bb81af5e46de665cb193261f7c7b865b988c92dd7b2d", "teste": "1a9d25a3390f7587a1c95ca8a96da19a8043c693861e56d5fc217ef32b3a27f4", "betatester": "e100594768e0ae6be1378691586632383b00f3dc4d0fc638946482de3ba6e5ba"}, "notas": "PixelCorner Alpha 0.9 - tema grafite + verde-limao com preto um pouco mais escuro (painel, previa, tour, icone), mesma Alpha 0.9 nao publicada. So cor: funcao, variantes, onboarding, PT/EN, presets e projetos existentes iguais. .zxp e o caminho principal de instalacao.", "canal": "stable", "beta": null}
