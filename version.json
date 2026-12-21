@@ -1,1 +1,18 @@
-{"alpha":"0.10","versao":"0.10.0","download":"https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_Alpha_0.10_instalador.zxp","variantes":{"oficial":"https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_Alpha_0.10_instalador.zxp","teste":"https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_TESTE_Alpha_0.10_instalador.zxp","betatester":"https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_BETATESTER_Alpha_0.10_instalador.zxp"},"sha256":{"oficial":"68074acacaf46bd9c97835b3b8d1711ec2daedc8f952ffb1b043e5b744000c07","teste":"155ac0b4e283723f38b35039a9b123c6a1ca59ae112dd355f55189690fa72d3e","betatester":"b4d11b0dc666bf89191d6ae793aa9694b241c7df6e9471f7b16a6302f350854f"},"notas":"PixelCorner Alpha 0.10 - mega revisao: atualizacao confere pasta real, SHA e disco antes do sucesso, rollback; PT/EN auditados. Tema grafite escuro + verde-limao.","canal":"stable","beta":null}
+{
+  "alpha": "0.13",
+  "versao": "0.13.0",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_Alpha_0.13_instalador.zxp",
+  "variantes": {
+    "oficial": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_Alpha_0.13_instalador.zxp",
+    "teste": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_TESTE_Alpha_0.13_instalador.zxp",
+    "betatester": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_BETATESTER_Alpha_0.13_instalador.zxp"
+  },
+  "sha256": {
+    "oficial": "5b10c3534a647e896b808b3fb6f63fc6c01dcda6cf56db90486ae4c792993aa4",
+    "teste": "7a674f3483d39737452c93348fff7a8f94a9e470b9f1cfe9083723dc038761ac",
+    "betatester": "2c1108114572b4da849c33a3cd51a2fc6d7fd6e1f5a599ba84df0668441ab5b4"
+  },
+  "notas": "PixelCorner Alpha 0.13 - host Premiere/After detectado certo, seletor visual de canto de volta, atualizacao sem converter variante.",
+  "canal": "stable",
+  "beta": null
+}
