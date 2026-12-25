@@ -1,18 +1,18 @@
 {
-  "alpha": "0.13",
-  "versao": "0.13.0",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_Alpha_0.13_instalador.zxp",
+  "alpha": "0.14",
+  "versao": "0.14.0",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_Alpha_0.14_instalador.zxp",
   "variantes": {
-    "oficial": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_Alpha_0.13_instalador.zxp",
-    "teste": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_TESTE_Alpha_0.13_instalador.zxp",
-    "betatester": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_BETATESTER_Alpha_0.13_instalador.zxp"
+    "oficial": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_Alpha_0.14_instalador.zxp",
+    "teste": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_TESTE_Alpha_0.14_instalador.zxp",
+    "betatester": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_BETATESTER_Alpha_0.14_instalador.zxp"
   },
   "sha256": {
-    "oficial": "5b10c3534a647e896b808b3fb6f63fc6c01dcda6cf56db90486ae4c792993aa4",
-    "teste": "7a674f3483d39737452c93348fff7a8f94a9e470b9f1cfe9083723dc038761ac",
-    "betatester": "2c1108114572b4da849c33a3cd51a2fc6d7fd6e1f5a599ba84df0668441ab5b4"
+    "oficial": "0ce437b90ed18422859334aed604463f80d7ef2d485a7cdfddc1ab808e7b1204",
+    "teste": "0778d1d7daf3b2a4824dd5e44dcdea50db39940ed4be1e7a6cef523dabc0b7ee",
+    "betatester": "f06676c6d51676de3ab64c46fe2b475b42a1bd0707577a1249939a6829c6ba1b"
   },
-  "notas": "PixelCorner Alpha 0.13 - host Premiere/After detectado certo, seletor visual de canto de volta, atualizacao sem converter variante.",
+  "notas": "PixelCorner Alpha 0.14 - correcoes incorporadas: cor de sombra/borda pelo caminho certo do Premiere, mover de canto lendo posicao/escala/crop reais na agulha, efeitos de canto conflitantes limpos (Rounded Crop x Mask with Shape x Crop+Roughen), remover conferindo posicao e residuo, camada curta no After aplicada parada com aviso, frame real exportado pelo timecode, atualizacao seguindo redirecionamento relativo e leitura UTF-8 do canal. Onboarding tour v3, painel compacto, tema grafite escuro + verde-limao e variantes mantidos. .zxp e o caminho principal de instalacao.",
   "canal": "stable",
   "beta": null
 }
