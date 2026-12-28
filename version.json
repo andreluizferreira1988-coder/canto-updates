@@ -1,1 +1,25 @@
-{"alpha": "0.22", "versao": "0.22.0", "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_Alpha_0.22_instalador.zxp", "variantes": {"oficial": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_Alpha_0.22_instalador.zxp", "teste": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_TESTE_Alpha_0.22_instalador.zxp", "betatester": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_BETATESTER_Alpha_0.22_instalador.zxp"}, "sha256": {"oficial": "b445c84f586a00c4b675ab6229d3a114c1d2b7860d48d5ab45fd26745e4cfd96", "teste": "162698563742db29f724502105c076141f823d781706189ff3d5448c028554c8", "betatester": "f8b7c90dcb2794130e21a291caae9aaa4c3178f4a64f02dd4ad28cc4aeacad60"}, "painel": {"oficial": {"download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_Alpha_0.22_painel.zip", "sha256": "822dbef6e403a0411ef4e3f29f3fa2e84a976e03bf31f34c56af3547277f098f", "tamanho": 193710}, "teste": {"download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_TESTE_Alpha_0.22_painel.zip", "sha256": "1b86878bfa9cfabfe4072e2379a8415a3f8e42fe0e230290721d2a324cd3bebb", "tamanho": 193714}, "betatester": {"download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_BETATESTER_Alpha_0.22_painel.zip", "sha256": "5be9895a62dae873c3bbd3ed0f4deb1e17fee0a418b3e6254095a9d37f67a1f2", "tamanho": 193725}}, "notas": "PixelCorner Alpha 0.22 - correcoes do teste real no After 2026-12-28: sombra/borda reaplicadas conferem cor/opacidade/direcao/distancia/suavidade relidas por matchName/indice PT/EN (expressao do slider nao atrapalha mais a gravacao/leitura; sem confirmacao, um aviso so nomeando o campo), erro sem duplicar, botao nao prende em Aplicando, previa interativa (arrastar corpo posiciona, canto redimensiona, ponto do PiP escrito), atualizacao direta por zip de painel dentro do plugin. Sem prova nova no host alem do teste que gerou as correcoes: provar Premiere e After PT/EN.", "canal": "stable", "beta": null}
+{
+  "alpha": "0.23",
+  "versao": "0.23.0",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_Alpha_0.23_painel.zip",
+  "painel": {
+    "oficial": {
+      "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_Alpha_0.23_painel.zip",
+      "sha256": "31445e324d5e33c8a6a48dcd09de6bad51ac411186b0854c1d73c7f671ec8aee",
+      "tamanho": 197749
+    },
+    "teste": {
+      "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_TESTE_Alpha_0.23_painel.zip",
+      "sha256": "0e8676c408c7452f2a4febbde5326fd7d4a2684697af2204bc34f6224fc4551c",
+      "tamanho": 197755
+    },
+    "betatester": {
+      "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_BETATESTER_Alpha_0.23_painel.zip",
+      "sha256": "4cf4505039368cb10a99e7f5db0bb0d09faef70f88f7a5714d7562bc9ca301a7",
+      "tamanho": 197766
+    }
+  },
+  "notas": "Alpha 0.23: UI/UX reformulada, onboarding igual em 3 passos, telas antigas removidas, motion blur nativo no Premiere, sombra/borda arredondadas. Atualizacao direta por zip de painel. Prova no Premiere/After do Andre pendente.",
+  "canal": "stable",
+  "beta": null
+}
