@@ -1,25 +1,25 @@
 {
-  "alpha": "0.23",
-  "versao": "0.23.0",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_Alpha_0.23_painel.zip",
+  "alpha": "0.24",
+  "versao": "0.24.0",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_Alpha_0.24_painel.zip",
   "painel": {
     "oficial": {
-      "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_Alpha_0.23_painel.zip",
-      "sha256": "31445e324d5e33c8a6a48dcd09de6bad51ac411186b0854c1d73c7f671ec8aee",
-      "tamanho": 197749
+      "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_Alpha_0.24_painel.zip",
+      "sha256": "313f15c8a4ba9a78812ed170b7948c677e35ad37d5adcbb5a0ae4ab22d69cb3e",
+      "tamanho": 198389
     },
     "teste": {
-      "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_TESTE_Alpha_0.23_painel.zip",
-      "sha256": "0e8676c408c7452f2a4febbde5326fd7d4a2684697af2204bc34f6224fc4551c",
-      "tamanho": 197755
+      "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_TESTE_Alpha_0.24_painel.zip",
+      "sha256": "257920d2362c6e67c8a0c391ff574c33920b258d906d746f42049cca1f9ddf98",
+      "tamanho": 198394
     },
     "betatester": {
-      "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_BETATESTER_Alpha_0.23_painel.zip",
-      "sha256": "4cf4505039368cb10a99e7f5db0bb0d09faef70f88f7a5714d7562bc9ca301a7",
-      "tamanho": 197766
+      "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/canto-updates/main/PixelCorner_BETATESTER_Alpha_0.24_painel.zip",
+      "sha256": "a6ad9ff0aaaf04a56f17ad5b1e4ef8f12fb6b91a2a5847f6a80eda4f176fd6fc",
+      "tamanho": 198406
     }
   },
-  "notas": "Alpha 0.23: UI/UX reformulada, onboarding igual em 3 passos, telas antigas removidas, motion blur nativo no Premiere, sombra/borda arredondadas. Atualizacao direta por zip de painel. Prova no Premiere/After do Andre pendente.",
+  "notas": "Alpha 0.24: aviso de atualizacao uma vez so (mostrar registra, Entendi dispensa na versao alvo, reabrir nao repete). PiP/sombra e onboarding iguais aos da 0.23. Atualizacao direta por zip de painel. Prova no Premiere/After do Andre pendente.",
   "canal": "stable",
   "beta": null
 }
